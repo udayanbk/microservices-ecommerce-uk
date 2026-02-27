@@ -1,4 +1,17 @@
 import { Injectable } from '@nestjs/common';
+import { ConfigService as NestConfigService } from '@nestjs/config';
 
 @Injectable()
-export class ConfigService {}
+export class ConfigService {
+  constructor(private readonly configService: NestConfigService) {}
+
+  get(key: string): string {
+    const value = this.configService.get<string>(key);
+
+    if (!value) {
+      throw new Error(`Missing config key: ${key}`);
+    }
+
+    return value;
+  }
+}
