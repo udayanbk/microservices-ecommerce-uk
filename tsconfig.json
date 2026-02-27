@@ -1,0 +1,63 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "resolvePackageJsonExports": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "removeComments": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2023",
+    "sourceMap": true,
+    "outDir": "./dist",
+    "baseUrl": "./",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": false,
+    "strictBindCallApply": false,
+    "noFallthroughCasesInSwitch": false,
+    "paths": {
+      "@ecom/config": [
+        "libs/config/src"
+      ],
+      "@ecom/config/*": [
+        "libs/config/src/*"
+      ],
+      "@ecom/kafka": [
+        "libs/kafka/src"
+      ],
+      "@ecom/kafka/*": [
+        "libs/kafka/src/*"
+      ],
+      "@ecom/logger": [
+        "libs/logger/src"
+      ],
+      "@ecom/logger/*": [
+        "libs/logger/src/*"
+      ],
+      "@ecom/prisma": [
+        "libs/prisma/src"
+      ],
+      "@ecom/prisma/*": [
+        "libs/prisma/src/*"
+      ],
+      "@ecom/rabbitmq": [
+        "libs/rabbitmq/src"
+      ],
+      "@ecom/rabbitmq/*": [
+        "libs/rabbitmq/src/*"
+      ],
+      "@ecom/redis": [
+        "libs/redis/src"
+      ],
+      "@ecom/redis/*": [
+        "libs/redis/src/*"
+      ]
+    }
+  }
+}
