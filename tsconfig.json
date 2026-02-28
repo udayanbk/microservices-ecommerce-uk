@@ -28,6 +28,12 @@
       "@ecom/config/*": [
         "libs/config/src/*"
       ],
+      "@ecom/id-generator": [
+        "libs/id-generator/src"
+      ],
+      "@ecom/id-generator/*": [
+        "libs/id-generator/src/*"
+      ],
       "@ecom/kafka": [
         "libs/kafka/src"
       ],
